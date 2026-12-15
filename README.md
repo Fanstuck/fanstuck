@@ -1,10 +1,10 @@
 <a href="https://github.com/Fanstuck?tab=repositories"><img src="./profile.svg" width="100%" alt="Fanstuck · AI 工程师、技术作者。6 个公开非 Fork 仓库，92 Stars，22 Forks。主要语言为 Python 和 JavaScript。" /></a>
 
-## 你好，我是史塔克 👋
+## 你好，我是Stark 👋
 
 我是熊文韬，写文章用 **fanstuck** 这个名字。以前做数据挖掘，现在做 AI 应用开发。写代码时喜欢顺着一个问题追到底，弄明白了，就把过程写下来。
 
-我创办了 [**AIT 开源社区**](https://github.com/AIT-Community)，也和朋友一起发起了 [**一词未尽**](https://github.com/ztword/one-more-token)。我还在写公众号 **「数学建模岛」**，和同学们一起拆解赛题、跑模型，看看改掉一个假设，结论会怎么变。
+我创办了 [**AIT 开源社区**](https://github.com/AIT-Community)。我还在写公众号 **「数学建模岛」**，和同学们一起拆解赛题、跑模型，看看改掉一个假设，结论会怎么变。
 
 ## 开源作品
 
