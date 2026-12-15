@@ -25,6 +25,7 @@
   </tr>
   
 </table>
+
 - [AI 回答得头头是道，怎么一查原文，条号就对不上了？](https://blog.csdn.net/master_hunter/article/details/171197593)
 - [开源项目重构应该怎么做？以 SQL 血缘系统为例](https://cloud.tencent.com/developer/article/2575862)
 - [如何更好地利用 AI 进行数学建模？](https://cloud.tencent.com/developer/article/2582554)
@@ -38,8 +39,7 @@
 
 <sub>2026-12-15 快照 · CSDN 统计原创，知乎赞同和收藏含回答，— 表示暂无公开总数。页首仅统计公开非 Fork 仓库，语言占比按代码字节数计算。</sub>
 ### 📈 GitHub Activity Graph:
-![Quiec's github stats](https://github-readme-stats.vercel.app/api/top-langs/?username=fanstuck&theme=vue-light)
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=fanstuck"></img>
+![fanstuck's github activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=fanstuck&theme=dracula)
 
 ![fanstuck's github activity graph](https://raw.githubusercontent.com/Fanstuck/fanstuck/output/github-contribution-grid-snake.svg)
 
